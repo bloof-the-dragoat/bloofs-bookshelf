@@ -75,7 +75,7 @@ No knowledge of *Torn Usunder* is required, and only a basic sense of *Helluva B
 
 - **Bloof:** A dragon-goat beastkin with a careful, joking exterior and a habit of watching the exits.
 - **Loona:** A hellhound with a sharp tongue, a short fuse, and good reasons to dislike parties.
-- **V (Vendetta):** A loud, chaotic hellhound with a talent for turning small bets into big nights.
+- **V (Vendetta):** A loud, chaotic shark-demon hybrid turned hellhound with a talent for turning small bets into big nights.
 - **Queen Bee:** The host. Warm, bright, and impossible to say no to.
 - **Tex:** Queen Bee's calm, watchful bodyguard and partner.
 
