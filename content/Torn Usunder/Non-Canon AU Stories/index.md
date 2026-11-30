@@ -65,6 +65,22 @@ Bloof has been keeping their distance, and Seris has noticed. An evening at her 
 - The specific changes in Bloof's desires and their consequences are part of this AU.
 
 ---
+### [[No Pictures Tonight]]
+
+**Status**: Complete
+**Setting**: Non-canon Helluva Boss crossover (Hellverse AU). Not part of the Torn Usunder main timeline. Based on Helluva Boss - Queen Bee: S1E8
+**Content notes**: Mature. Contains strong language, heavy drinking and intoxication, a gender-shifting character (Bloof shifts between forms, and their pronouns stay they/them), bullying and harassment themes, and sexual content.
+
+**Summary**:
+Bloof agrees to go to a party with Loona, who is nervous about being there and still raw from the last one. The place is packed, loud, and full of strangers staring at Bloof. As the night goes on, Bloof keeps one eye on the exits and the other on Loona. A few small accidents, a lot of bad decisions, and one rule about pictures change what the two of them are to each other.
+
+**Related Characters**:
+Characters: Bloof, Loona, V(Vendetta), Queen Bee, Tex
+
+> [!warning] Content warning
+> Contains heavy drinking and drunkenness, bullying, a gender-shifting character, and explicit-leaning sexual content. A character's intoxication is shown but is not framed as consent.
+
+---
 
 
 ### [[Torn Usunder/Non-Canon AU Stories/Hell Usunder/index|Hell Usunder]]
