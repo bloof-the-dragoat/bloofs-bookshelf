@@ -1,5 +1,5 @@
 
-# No Pictures Tonight - Chapter 1
+# Chapter 01 - Decorative Straps
 
 ---
 The cab pulled away from the curb, and the street kept vibrating without it.
