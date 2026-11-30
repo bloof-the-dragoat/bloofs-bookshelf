@@ -1,23 +1,3 @@
----
-type: scene
-status: finalized
-canon: au-non canon
-continuity: crossover (Hell Usunder / Helluva Boss)
-working-title: No Pictures Tonight
-scene-number: "5"
-beat:
-pov: Bloof (close third)
-characters:
-  - "[[Bloof - Part 1|Bloof]]"
-  - "[[Vendetta]]"
-  - Loona
-  - Beelzebub (Bee)
-next-scene:
-tags:
-  - hellverse-au
-  - fanfic
-  - party
----
 
 # No Pictures Tonight - Chapter 5
 

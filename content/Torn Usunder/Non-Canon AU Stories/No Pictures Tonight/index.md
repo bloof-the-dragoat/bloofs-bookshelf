@@ -51,11 +51,11 @@ Bloof would like it noted that they did try to stick to the plan.
 ## Start reading
 
 
-1. [[Torn Usunder/Non-Canon AU Stories/No Pictures Tonight/No Pictures Tonight - Chapter 1|No Pictures Tonight - Chapter 1]]
-2. [[Torn Usunder/Non-Canon AU Stories/No Pictures Tonight/No Pictures Tonight - Chapter 2|No Pictures Tonight - Chapter 2]]
-3. [[Torn Usunder/Non-Canon AU Stories/No Pictures Tonight/No Pictures Tonight - Chapter 3|No Pictures Tonight - Chapter 3]]
-4. [[Torn Usunder/Non-Canon AU Stories/No Pictures Tonight/No Pictures Tonight - Chapter 4|No Pictures Tonight - Chapter 4]]
-5. [[Torn Usunder/Non-Canon AU Stories/No Pictures Tonight/No Pictures Tonight - Chapter 5|No Pictures Tonight - Chapter 5]]
+1. [[Torn Usunder/Non-Canon AU Stories/No Pictures Tonight/No Pictures Tonight - Chapter 1|Chapter 1 — Decorative Straps]]
+2. [[Torn Usunder/Non-Canon AU Stories/No Pictures Tonight/No Pictures Tonight - Chapter 2|Chapter 2 — Queen's Orders]]
+3. [[Torn Usunder/Non-Canon AU Stories/No Pictures Tonight/No Pictures Tonight - Chapter 3|Chapter 3 — Heat Treatment]]
+4. [[Torn Usunder/Non-Canon AU Stories/No Pictures Tonight/No Pictures Tonight - Chapter 4|Chapter 4 — Harlot]]
+5. [[Torn Usunder/Non-Canon AU Stories/No Pictures Tonight/No Pictures Tonight - Chapter 5|Chapter 5 — Your Move]]
 
 
 ---
