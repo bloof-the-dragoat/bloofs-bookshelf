@@ -65,7 +65,7 @@ Bloof has been keeping their distance, and Seris has noticed. An evening at her 
 - The specific changes in Bloof's desires and their consequences are part of this AU.
 
 ---
-### [[No Pictures Tonight]]
+### [[Torn Usunder/Non-Canon AU Stories/No Pictures Tonight/index|No Pictures Tonight]]
 
 **Status**: Complete
 **Setting**: Non-canon Helluva Boss crossover (Hellverse AU). Not part of the Torn Usunder main timeline. Based on Helluva Boss - Queen Bee: S1E8
