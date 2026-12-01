@@ -65,7 +65,7 @@ Bloof has been keeping their distance, and Seris has noticed. An evening at her 
 - The specific changes in Bloof's desires and their consequences are part of this AU.
 
 ---
-### [[Torn Usunder/Non-Canon AU Stories/Hellverse AUs/index]]
+### [[Torn Usunder/Non-Canon AU Stories/Hellverse AUs/index|Hellverse AUs]]
 
 # Hellverse AUs
 
