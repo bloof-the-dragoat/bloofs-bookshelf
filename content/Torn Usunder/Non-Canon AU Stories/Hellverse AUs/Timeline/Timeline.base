@@ -1,7 +1,7 @@
 filters:
   and:
-    - file.inFolder("12 - AUs/Hellverse AUs")
-    - '!file.inFolder("12 - AUs/Hellverse AUs/Timeline")'
+    - file.inFolder("Torn Usunder/Non-Canon AU Stories/Hellverse AUs")
+    - '!file.inFolder("Torn Usunder/Non-Canon AU Stories/Hellverse AUs/Timeline")'
     - sort != null
 formulas:
   placement_any: if(placement, placement, place)

@@ -35,7 +35,7 @@ Characters: Bloof, Loona, V (Vendetta), Queen Bee, Tex
 > Contains heavy drinking and drunkenness, bullying, a gender-shifting character, and explicit-leaning sexual content. A character's intoxication is shown but is not framed as consent.
 
 ---
-### [[Torn Usunder/Non-Canon AU Stories/Hellverse AUs/Apology Tour AU]]
+### [[Torn Usunder/Non-Canon AU Stories/Hellverse AUs/Apology Tour AU|Apology Tour AU]]
 
 
 **Status**: Complete
