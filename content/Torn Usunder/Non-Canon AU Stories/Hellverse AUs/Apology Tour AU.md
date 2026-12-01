@@ -5,7 +5,7 @@ canon: au-non canon
 universe: AU
 au-name: Apology Tour AU
 characters:
-  - "[[AU Bloof]]"
+  - "[[Unburdened Bloof - AU]]"
   - Stolas
   - Verosika Mayday
   - Blitzø
@@ -15,12 +15,15 @@ tags:
   - fanfic
   - helluva-boss
   - romance
+anchor: Helluva Boss S2E9
+sort: 2.9
+place: fixed
 ---
 
 # Wanted
 
 > [!info] AU note
-> Non-canon AU (Helluva Boss S2E9 "Apology Tour"). Based on [[Apology Tour AU - Bloof and Stolas]]. Uses [[AU Bloof]] and show-based Stolas. While some dialogue between Stolas and Blitzo is cut, you may assume that they have the same conversation during the party(and beforehand) that they do in show! (Some of it is slightly edited here)
+> Non-canon AU (Helluva Boss S2E9 "Apology Tour"). Based on [[Apology Tour AU - Bloof and Stolas]]. Uses [[Unburdened Bloof - AU]] and show-based Stolas. While some dialogue between Stolas and Blitzo is cut, you may assume that they have the same conversation during the party(and beforehand) that they do in show! (Some of it is slightly edited here)
 
 >[!Warning]
 >Gay. Like very gay. SUPER gay. ok there's ur warning enjoy

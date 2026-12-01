@@ -1,0 +1,64 @@
+filters:
+  and:
+    - file.inFolder("12 - AUs/Hellverse AUs")
+    - '!file.inFolder("12 - AUs/Hellverse AUs/Timeline")'
+    - sort != null
+formulas:
+  placement_any: if(placement, placement, place)
+properties:
+  file.folder:
+    displayName: Story folder
+  note.anchor:
+    displayName: Helluva Boss anchor
+  note.sort:
+    displayName: Sort
+  note.sort_max:
+    displayName: Latest sort
+  formula.placement_any:
+    displayName: Placement
+  note.bloof_state:
+    displayName: Bloof version
+views:
+  - type: table
+    name: Hellverse AUs Timeline
+    order:
+      - sort
+      - file.name
+      - file.folder
+      - anchor
+      - formula.placement_any
+      - sort_max
+      - bloof_state
+    sort:
+      - property: sort
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: By story
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - sort
+      - anchor
+      - formula.placement_any
+      - bloof_state
+    sort:
+      - property: sort
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: cards
+    name: By placement
+    groupBy:
+      property: formula.placement_any
+      direction: ASC
+    order:
+      - file.name
+      - anchor
+      - bloof_state
+    sort:
+      - property: sort
+        direction: ASC

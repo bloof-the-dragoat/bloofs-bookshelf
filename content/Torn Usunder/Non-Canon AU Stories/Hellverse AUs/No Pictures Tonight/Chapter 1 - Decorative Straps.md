@@ -1,5 +1,27 @@
-
-# Chapter 01 - Decorative Straps
+---
+type: scene
+status: finalized
+canon: au-non canon
+continuity: crossover (Hell Usunder / Helluva Boss)
+working-title: No Pictures Tonight
+scene-number: "1"
+beat:
+pov: Bloof (close third)
+characters:
+  - "[[Bloof - Part 1|Bloof]]"
+  - "[[Vendetta]]"
+  - Loona
+  - Beelzebub (Bee)
+next-scene:
+tags:
+  - hellverse-au
+  - fanfic
+  - party
+anchor: "Helluva Boss S1E8"
+sort: 1.8
+placement: fixed
+---
+# No Pictures Tonight - Chapter 1
 
 ---
 The cab pulled away from the curb, and the street kept vibrating without it.
