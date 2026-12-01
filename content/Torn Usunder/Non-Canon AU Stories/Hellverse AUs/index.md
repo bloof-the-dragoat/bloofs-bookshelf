@@ -18,7 +18,8 @@ Non-canon Helluva Boss crossover stories featuring Bloof. None of these are part
 
 ---
 
-## No Pictures Tonight
+### [[Torn Usunder/Non-Canon AU Stories/Hellverse AUs/No Pictures Tonight/index|No Pictures Tonight]]
+
 
 **Status**: Complete
 **Setting**: Non-canon Helluva Boss crossover (Hellverse AU). Not part of the Torn Usunder main timeline. Based on Helluva Boss - Queen Bee: S1E8
@@ -34,7 +35,8 @@ Characters: Bloof, Loona, V (Vendetta), Queen Bee, Tex
 > Contains heavy drinking and drunkenness, bullying, a gender-shifting character, and explicit-leaning sexual content. A character's intoxication is shown but is not framed as consent.
 
 ---
-## Apology Tour AU
+### [[Torn Usunder/Non-Canon AU Stories/Hellverse AUs/Apology Tour AU]]
+
 
 **Status**: Complete
 **Setting**: Non-canon Helluva Boss crossover (Hellverse AU). Not part of the Torn Usunder main timeline. Based on Helluva Boss - Apology Tour: S2E9

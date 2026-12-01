@@ -17,7 +17,7 @@ These stories are shared for friends to read. Each one has its own summary below
 
 ## Story Index
 
-### [[Static and Ember]]
+### [[Torn Usunder/Non-Canon AU Stories/Static and Ember]]
 **Status:** Complete
 **Setting:** Near the end of Act 2 of *Torn Usunder*.
 **Content notes:** Mature. Contains strong language, emotional distress, themes of guilt and self-hatred, and sexual content.
@@ -35,7 +35,7 @@ Themes of self-harm, hurt-comfort, and trauma.
 
 ---
 
-### [[Cornered]]
+### [[Torn Usunder/Non-Canon AU Stories/Cornered]]
 **Status:** Complete
 **Setting:** Alternate timeline, later than the main story's current point. Set at a party and a private suite.
 **Content notes:** Mature. Contains alcohol use, strong language, and sexual content.
@@ -49,7 +49,7 @@ Seris talks a reluctant Bloof into attending a crowded party. Bloof is overwhelm
 
 ---
 
-### [[Mine to Bleed]]
+### [[Torn Usunder/Non-Canon AU Stories/Mine to Bleed]]
 **Status:** Complete
 **Setting:** A *Torn Usunder* AU, several weeks after the fight with V.
 **Content notes:** Explicit. Contains graphic sexual content, bloodplay, knifeplay, biting, sexual strangulation, and unhealthy relationship dynamics.
