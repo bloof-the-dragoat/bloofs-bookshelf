@@ -54,7 +54,7 @@ Bloof's mouth twitched. "I'm...assessing the structure."
 
 "It's the same jacket. It just has more straps."
 
-"Hey! They're *decorative* straps."
+"Oh, shut your ass. They're *decorative* straps!"
 
 Loona made a short sound through her nose, quickly swallowed, which in Bloof's experience counted as a full laugh. Behind them, their tail gave one small, pleased flick before they could stop it.
 
@@ -88,9 +88,9 @@ Then one eye found them through the curls, violet-magenta and ringed with a slow
 
 <span class="voice-vendetta">"Surprise."</span> 
 
-"What the fu**—**you're a *dog.*"
+"What the fu**why the fuck are you a *dog*?** No offense, Loona."
 
-<span class="voice-vendetta">"Hellhound. Different species, higher rent, and still hot as fuck."</span> She spread her arms and turned a slow circle to let the tail do its work. <span class="voice-vendetta">"Bee's parties are mostly hounds, plus some imps. A few of them know the Scourge by reputation, so I go as a regular. Nobody asks questions when you look like everyone else!"</span>
+<span class="voice-vendetta">"Hellhound, bitch. Different species, higher rent, and still hot as fuck."</span> She spread her arms and turned a slow circle to let the tail do its work. <span class="voice-vendetta">"Bee's parties are mostly hounds, plus some imps. A few of them know the Scourge by reputation, so I go as a regular. Nobody asks questions when you look like everyone else!"</span>
 
 Bloof's gaze dropped to the tail. "That's a cloud."
 
@@ -100,7 +100,7 @@ Bloof's gaze dropped to the tail. "That's a cloud."
 
 <span class="voice-vendetta">"You're just jealous you don't have fluff."</span>
 
-"I have some. And I have scales."
+"I literally do, *and* I have scales."
 
 <span class="voice-vendetta">"Exactly."</span>
 
@@ -112,11 +112,11 @@ Bloof turned their head. Slowly, with the kind of calm that usually came right b
 
 <span class="voice-vendetta">"It is a party."</span>
 
-"You did not tell me it was a hellhound party."
+"You did not tell me it was a *hellhound* party."
 
 <span class="voice-vendetta">"...Huh."</span> V's ears tilted. She seemed, genuinely, to be doing the math. <span class="voice-vendetta">"I didn't think about you not being one."</span>
 
-"I'm a *dragon-goat.*"
+"Wha—I'm a *dragon-goat.*"
 
 <span class="voice-vendetta">"I know what you are."</span>
 
@@ -124,11 +124,11 @@ Bloof turned their head. Slowly, with the kind of calm that usually came right b
 
 <span class="voice-vendetta">"I'm aware of the horns, Bloof."</span>
 
-"And a second set of fucking eyes."
+"And a second set of *fucking eyes*."
 
 <span class="voice-vendetta">"I will concede,"</span> V said, with a great deal of dignity, <span class="voice-vendetta">"you might stand out. a bit."</span>
 
-"You motherfuck—UGH".
+"You motherfuck—UGHH".
 
 *She forgot I'm not a hound?? At a party for hounds?? This bitch.*
 
@@ -196,9 +196,9 @@ Loona glanced up at them. She held the look for half a second, ears under the ho
 
 "You'd leave for me?"
 
-"I'd leave for *me.*" They shrugged. "You're a good excuse."
+"I'd leave for *me.*" They shrugged. "But...you're a good excuse."
 
-"You know, that was almost nice."
+"You know, that was *almost* nice."
 
 "I'll fix it." Bloof kept their face perfectly flat. "Why did the dragon turn down the drink?"
 
@@ -212,7 +212,7 @@ Loona closed her eyes. She exhaled through her nose, long and slow, the way some
 
 Then she pulled her hood forward over her ears and walked into the party ahead of them, so Bloof wouldn't see her smile.
 
-Bloof followed, one step behind and to the left, close enough that their arm brushed hers.
+Bloof followed, smirking, one step behind and to the left, close enough that their arm brushed hers.
 
 ***
 Bloof had braced for noise. They had not braced for how much of it would have **weight**. The bass came up through the floor and into their knees, voices stacked on top of it, and over everything the lights rolled across the honeycomb ceiling in slow, hot waves: pink, then gold, then that bruised violet that seemed to leave an afterimage on the inside of their skull. Confetti drifted down in lazy spirals. A tray of glowing drinks bobbed past at shoulder height, trailing sweet, sugary heat.
@@ -229,7 +229,7 @@ _Fine is a strong word for "my skull is a radiator."_
 
 "Yep."
 
-"You're doing the thing where you look at the floor."
+"Liar. You're doing the thing where you look at the floor."
 
 "It's nice flooring. Good layout."
 
@@ -263,11 +263,11 @@ Bloof's tail curled once against the back of their leg. They held their face ver
 
 "At _you._ I mean."
 
-"Yea. I *noticed*."
+"Yea. I fuckin *noticed*."
 
 "Okay. Just checking you noticed."
 
-"Thanks."
+"Ahhh. *Thanks*."
 
 She almost smiled. It was a thin thing, and it vanished the moment somebody near the snack table laughed too loudly. Her ears flattened under the hood.
 
@@ -281,7 +281,7 @@ She almost smiled. It was a thin thing, and it vanished the moment somebody near
 
 "No dancing."
 
-"I'd rather chew glass."
+"No shit."
 
 "If anyone says 'vibes,' we leave."
 
@@ -327,19 +327,19 @@ There was a group by the snack table, five or six hounds and an imp, laughing at
 
 "Don't say okay like that."
 
-"I said it like a regular okay."
+"I said it like a regular okay!"
 
 "You said it like a coach."
 
-"Okay," Bloof said, more quietly. "Go."
+"Oh, *my bad*. Okay," Bloof said, more quietly. "Go."
 
-She went.
+She snorted, got serious, then went.
 
 Bloof watched the hood move through the crowd. Loona walked straight and fast, the way she did when she was too afraid to do anything else, and stopped one step short of the group. A hound glanced at her. The laughter dipped. The conversation tilted, smoothly, politely, onto a different subject, and Loona stood at the edge of it with her hands in her pockets for three long seconds, nodded once at nothing, and walked back.
 
 She leaned against the wall hard enough to rattle it.
 
-"That went *great*."
+"Well. That went fucking *great*."
 
 "You walked up."
 
@@ -347,11 +347,11 @@ She leaned against the wall hard enough to rattle it.
 
 "You stood there _bravely._"
 
-"That's not a thing."
+"Bloof. That's not a thing."
 
-"It's about... twenty percent of the thing." Bloof tilted their head. "Okay, it didn't go well. But you walked up there. Most of that is the hardest part. The next part is saying, like, one word."
+"It's about... like, twenty percent of the thing." Bloof tilted their head. "Okay, it didn't go well. But you walked up there. Most of that is the hardest part. The next part is saying, like, one word."
 
-"Wow. Thanks. Love the math."
+"Wow. Thanks. *Love* the math."
 
 "I'm very good at math."
 
@@ -419,7 +419,7 @@ Her voice had dropped. She did not look at them.
 
 "I mean it, shut up."
 
-"I am. Totally. I'm doing it right now."
+"I am. *Totally*. I'm doing it right now."
 
 She snorted. It was almost a laugh.
 
@@ -451,7 +451,7 @@ Loona's jaw worked. Her eyes stayed on the hound's face.
 
 "That's not helping."
 
-"It's helping _me._"
+"It's helping _me._ He does anything else, we can both bite his face off together, okay?"
 
 A long second. Then a breath, long and shaky, and the fist loosened one finger at a time. The hound had already taken a step back, hands raised, muttering about hellhounds having no sense of humor, and drifted off into the dark.
 
@@ -509,7 +509,7 @@ Loona was staring at them with her mouth slightly open.
 
 _Do not say anything. Whatever your mouth is about to do, don't._
 
-"They're not doing a thing," Bloof said, and the ears, traitorously, tilted a few degrees lower. "Oh, shut up."
+"They're not doing a thing," Bloof said, and the ears, traitorously, tilted a few degrees lower. "Oh, *shut up*. What are you, a light expert now?"
 
 Loona's grin was slow and wicked, and entirely pleased. She said nothing. It was, Bloof thought, the cruelest thing she had done all night.
 
@@ -579,7 +579,7 @@ Their ears had flattened a while ago. They were not sure when. Each compliment l
 
 "They keep staring," Loona said, from the wall.
 
-"They're being nice."
+"They're being... nice? I think?"
 
 "They're _shopping._"
 
@@ -589,11 +589,11 @@ Bloof turned their head. She was leaning against the plaster with her phone dang
 
 "I'm having a _great_ time. You're the entertainment. It's like a documentary."
 
-"Good to see your sarcasm is back."
+"Ah, good to see your sarcasm is back."
 
 "It never left. It's just expensive. I'm spending it on _you._"
 
-"Ah, well that's *really* generous of you."
+"Ah, well that's *really* so generous of you."
 
 "I know. It's a gift."
 
@@ -611,7 +611,7 @@ He was drunk. That was the first thing, and the least of it. He was broad throug
 
 "Can I—"
 
-"**No**."
+"**Absolutely not**."
 
 "Just to _see_ if—"
 
@@ -621,9 +621,15 @@ The fingers closed around the base of Bloof's left horn, and the world went whit
 
 It was not pain. Pain Bloof knew how to hold. This was something else, a bright, wrong, electric shiver that ran straight down the spine and out through the tail, pooling in the backs of their knees and the soles of their feet and the roots of every tooth. Their claws twitched. Their ears pinned flat. Their breath caught somewhere under the ribs and refused to come out, and every nerve they owned went rigid and trembling at once. The upper lids snapped half open before Bloof clamped them down.
 
-_Do not bite him. Do not bite him. He is drunk, not evil, and you are in somebody's kitchen._
+*BITE HIM.*
 
-"Hands," Bloof said.
+*Do not bite him.* 
+
+*BITE HIM.*
+
+*Do not bite him. He is drunk, not evil. Calm down._*
+
+"Hands," Bloof said. 
 
 It came out flat, level, and very quiet.
 
@@ -683,11 +689,11 @@ Bloof looked at her. They had been looking at her, they realized, for several se
 
 "Shut up."
 
-"Like a small, very angry guard dog."
+"Heh. Like a small, very angry guard dog."
 
 "I will _bite_ you."
 
-"That would be consistent."
+"Yea? That would be consistent."
 
 Loona opened her mouth, closed it, and her whole face pinched with outrage and something dangerously close to a smile. "I hate that you're funny when I'm trying to be mad."
 
@@ -695,13 +701,13 @@ Loona opened her mouth, closed it, and her whole face pinched with outrage and s
 
 "It's _my_ gift, you stole that."
 
-"I'm borrowing it."
+"I'm *borrowing* it."
 
 The corner of her mouth finally gave in. It lasted maybe a second. Then she looked away, and Bloof, quietly, said, "Thank you."
 
 "Don't." Her voice was rough. "It's not a big deal."
 
-"It was. And very appreciated"
+"It was. And...very appreciated"
 
 "Don't make it weird."
 
@@ -709,7 +715,7 @@ The corner of her mouth finally gave in. It lasted maybe a second. Then she look
 
 "You're _thinking_ about making it weird. I can hear it."
 
-"Okay. I'm not saying it. I'm just glad you were there."
+"Okay. I'm not saying it. I'm just—glad you were there."
 
 Loona's jaw worked. Under her hood, her ears twitched, and the fabric rippled with the force of it, so Bloof could tell exactly how warm they had gone.
 
@@ -743,7 +749,7 @@ The hound at the bar was big. Tall and heavily muscled, dark gray all over, with
 
 The tail went up like a flag.
 
-"*Okay*," Bloof said, very gently. "That was a lot."
+"*Okay*," Bloof said, very gently. "Come *on*."
 
 "Shut _up._"
 
@@ -761,7 +767,7 @@ The tail went up like a flag.
 
 It was meant to close the topic. Bloof saw it for what it was, which was a door she was holding shut with both hands.
 
-"Somewhere," they said, "is not here."
+"Somewhere," they said, "is *not* here."
 
 "What?"
 
