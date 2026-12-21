@@ -81,7 +81,7 @@ After a day of deliberately ragebaiting her, Bloof finds themself bound to the c
 
 
 > [!info] Part split
-> **Part 1:** The ragebait, the seal, the blindfold, the warm-up, the spell reveal, and the first round, ending with Seris using Bloof's mouth and telling them she's nowhere near done.
+> **Part 1:** Seris has had enough of Bloof's ragebait, and she fully intends to make them pay for it. Thoroughly.
 > **Part 2:** Bloof's plan to take back control, Seris's feral response, into the aftermath.
 
 
