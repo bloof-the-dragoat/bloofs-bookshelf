@@ -65,6 +65,39 @@ Bloof has been keeping their distance, and Seris has noticed. An evening at her 
 - The specific changes in Bloof's desires and their consequences are part of this AU.
 
 ---
+### [[Torn Usunder/Non-Canon AU Stories/Fangs and Silk - Part 1|Fangs and Silk (Part 1)]] · [[Torn Usunder/Non-Canon AU Stories/Fangs and Silk - Part 2|(Part 2)]]
+**Status:** Complete
+**Setting:** A *Torn Usunder* AU set in an intimate, established relationship between Bloof and Seris, with no ties to the main timeline.
+**Content notes:** Explicit. Contains graphic sexual content, bondage, blindfolding, gagging, anal play, orgasm denial and edging, oral sex, biting and bloodplay, sexual breath play, magical restraint, a magically conjured penis, and a vibrating toy. Features dominance and submission, degradation-flavored dirty talk, and aftercare.
+**Parts:** [[Torn Usunder/Non-Canon AU Stories/Fangs and Silk - Part 1|Part 1]] · [[Torn Usunder/Non-Canon AU Stories/Fangs and Silk - Part 2|Part 2]]
+
+
+**Summary:**
+After a day of deliberately ragebaiting her, Bloof finds themself bound to the couch by one of Seris's seals, with her patience finally spent. What starts as a brat's dare turns into a night of control and surrender, as Seris takes apart every layer of Bloof's bravado with silk, teeth, and a very patient hand. By the end, the only one still talking is the one who has to ask nicely.
+
+
+> [!warning] Content warning
+> Graphic sexual content, bondage and restraint, edging and orgasm denial, breath play, biting and drawn blood, dominance and submission, degradation language, and a spell-created penis. Every restraint and power-play element is consensual, with a built-in tail-tap safe signal and aftercare, but it still contains intense dynamics.
+
+
+> [!info] Part split
+> **Part 1:** The ragebait, the seal, the blindfold, the warm-up, the spell reveal, and the first round, ending with Seris using Bloof's mouth and telling them she's nowhere near done.
+> **Part 2:** Bloof's plan to take back control, Seris's feral response, into the aftermath.
+
+
+**Non-canon elements:**
+- This story is an alternate-universe exploration, not an event in the main continuity.
+- Bloof and Seris are already physically and romantically intimate, which the main-story notes treat as a future direction.
+- Seris's magical-penis spell, her enchanted vibrating toy, and her quick-cast seal on Bloof's body are AU inventions and not established magic.
+- The sensitivity of Bloof's horns and the intimate use of the Crown Eyes are AU details.
+- Seris's knowledge of Bloof's body and boundaries is AU-only, since Bloof's secrets remain hidden from her in canon.
+
+
+---
+
+
+---
+
 ### [[Torn Usunder/Non-Canon AU Stories/Hellverse AUs/index|Hellverse AUs]]
 
 # Hellverse AUs
