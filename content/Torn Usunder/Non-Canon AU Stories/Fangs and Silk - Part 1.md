@@ -717,4 +717,4 @@ Bloof wailed into her, loud and ruined, and Seris's laugh trembled.
 ---
 
 # Read Part Two!
-[[Torn Usunder/Non-Canon AU Stories/Fangs and Silk - Part 2|(Part 2)]]
+[[Torn Usunder/Non-Canon AU Stories/Fangs and Silk - Part 2|(Fangs and Silk - Part 2)]]
