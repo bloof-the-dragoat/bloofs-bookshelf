@@ -23,7 +23,7 @@ tags:
 created: 2026-12-11
 related-story: "[[Fangs and Silk - Part 1]]"
 ---
-# Fangs and Silk - Chapter 2
+# Fangs and Silk - Part 2
 
 Bloof had a plan, and it was a terrible one.
 

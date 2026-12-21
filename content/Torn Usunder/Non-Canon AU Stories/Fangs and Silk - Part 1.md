@@ -23,7 +23,7 @@ tags:
 created: 2026-12-11
 related-story: "[[Fangs and Silk - Part 2]]"
 ---
-# Fangs and Silk - Chapter 1
+# Fangs and Silk - Part 1
 
 The first sign that Seris had reached her limit was that she stopped answering.
 
