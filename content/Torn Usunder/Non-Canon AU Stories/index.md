@@ -26,7 +26,7 @@ These stories are shared for friends to read. Each one has its own summary below
 After a mission, Bloof shuts themself in a dark room in the sanctuary. They can't stop hearing what their enemy said: that Bloof was a monster who took someone away from them. Bazemir finds them and refuses to let them carry it alone. He tells Bloof about the hunting of his people and the cold years he spent frozen, and what that taught him about grief. Bloof breaks down, and the night turns into a confession of feelings neither of them has said aloud. 
 
 > [!warning] Content warning
-Themes of self-harm, hurt-comfort, and trauma.
+> Themes of self-harm, hurt-comfort, and trauma.
 
 **Non-canon elements:**
 - The romance between Bloof and Bazemir
@@ -89,7 +89,6 @@ After a day of deliberately ragebaiting her, Bloof finds themself bound to the c
 - This story is an alternate-universe exploration, not an event in the main continuity.
 - Bloof and Seris are already physically and romantically intimate, which the main-story notes treat as a future direction.
 - Seris's magical-penis spell, her enchanted vibrating toy, and her quick-cast seal on Bloof's body are AU inventions and not established magic.
-- The sensitivity of Bloof's horns and the intimate use of the Crown Eyes are AU details.
 - Seris's knowledge of Bloof's body and boundaries is AU-only, since Bloof's secrets remain hidden from her in canon.
 
 
